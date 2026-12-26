@@ -1,0 +1,11 @@
+    .gold-gradient-text { background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA7C11 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .gold-gradient-bg { background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%); }
+    .gold-border { border-color: rgba(212, 175, 55, 0.3); }
+    .gold-border:hover { border-color: rgba(212, 175, 55, 0.8); }
+    .glow-gold { box-shadow: 0 0 25px rgba(212, 175, 55, 0.15); }
+    .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -0.02em; }
+    .label { font-size: 11px; text-transform: uppercase; letter-spacing: .25em; color: #D4AF37; }
+    .btn { display: inline-block; padding: .85rem 1.6rem; border-radius: 999px; font-size: .875rem; font-weight: 600; }
+    .wrap { max-width: 68rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+    section { scroll-margin-top: 5rem; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #D4AF37; outline-offset: 3px; }
